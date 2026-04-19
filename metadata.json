@@ -1,0 +1,8 @@
+{
+  "name": "KylinMuse | Crystals & Sound Healing Sanctuary",
+  "description": "KylinMuse: A sanctuary of forest-infused crystals, river-echoed sound rituals, and 7.83Hz frequency tech for modern muses in Williamsburg, Virginia. Rooted in the ancient resonance of the Appalachian range and coastal James River.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}

@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@200;300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Georgia', serif;
+  --font-sans: 'Helvetica Neue', Arial, sans-serif;
+  
+  --color-kylin-cream: #fcfaf7;   /* bg-warm-sand */
+  --color-kylin-stone: #e8e2d6;   /* river-stone */
+  --color-kylin-gold: #3a4a35;    /* forest-green (updated from olive) */
+  --color-kylin-clay: #9c5d41;    /* virginia-clay (updated) */
+  --color-kylin-river: #5a7d8c;   /* james-river-blue */
+  --color-kylin-ink: #1a1a1a;     /* deep-shadow */
+  --color-kylin-dusk: #0f140d;    /* forest-night */
+}
+
+@layer base {
+  body {
+    @apply bg-kylin-cream text-kylin-ink font-sans antialiased selection:bg-kylin-gold/20;
+  }
+  
+  :focus-visible {
+    @apply outline-none ring-2 ring-kylin-gold ring-offset-2 ring-offset-kylin-cream;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-serif font-normal tracking-tight;
+  }
+}
+
+.kylin-container {
+  @apply max-w-[1280px] mx-auto px-6 md:px-12;
+}
+
+.kylin-glass {
+  @apply bg-white/70 backdrop-blur-md border-b border-black/5;
+}
+
+.kylin-button {
+  @apply px-8 py-4 rounded font-bold text-xs tracking-widest uppercase transition-all duration-300;
+}
+
+.hero-pattern {
+  background: linear-gradient(rgba(252,250,247,0.85), rgba(252,250,247,0.85)), 
+              repeating-linear-gradient(45deg, #f0ede6 0px, #f0ede6 1px, transparent 1px, transparent 25px);
+}
+
+.frequency-badge {
+  @apply inline-flex items-center bg-kylin-stone px-5 py-3 rounded-full text-[10px] font-bold text-kylin-gold tracking-widest;
+}
+
+.pulse-dot {
+  @apply w-2 h-2 bg-kylin-river rounded-full mr-3 animate-pulse opacity-80 shadow-[0_0_10px_rgba(90,125,140,0.5)];
+}
+
+.shumann-aura {
+  @apply absolute rounded-full border border-kylin-gold/10 mix-blend-multiply;
+}
+
+.text-editorial {
+  @apply leading-relaxed font-serif text-lg md:text-xl text-kylin-ink/70 italic;
+}
+
+/* Storytelling Layout Flourishes */
+.story-mask {
+  mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+}
+
+.video-overlay {
+  @apply absolute inset-0 bg-kylin-dusk/40 mix-blend-overlay pointer-events-none;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(2deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+.float-slow {
+  animation: float 8s ease-in-out infinite;
+}
+
+/* Custom Journal Styles */
+#journal h3 {
+  @apply tracking-tight leading-[1.1] font-serif font-light transition-all duration-700;
+}
+
+#journal .group:hover h3 {
+  @apply tracking-tighter italic;
+}
+
+.kylin-vertical-text {
+  writing-mode: vertical-rl;
+  text-transform: uppercase;
+  letter-spacing: 1em;
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+}
+
